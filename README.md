@@ -88,3 +88,10 @@ Instance format (JSON): a list of points with `id`, `x`, `y`. The solution is a 
 | 200 | 14184.74 | 11462.73 |
 
 On the small instances nn + 2-opt matches the brute-force optimum.
+
+## Small random instances benchmark (100 instances, seed=1)
+
+Tested in `tests/test_against_brute_force.py` against the exact brute-force optimum (`n` between 4 and 8):
+
+- **Nearest neighbour:** exact optimum in 32/100 instances (average gap: 5.17%).
+- **Nearest neighbour + 2-opt:** exact optimum in 94/100 instances (average gap: 0.12%).

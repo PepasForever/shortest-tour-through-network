@@ -21,8 +21,10 @@ def brute_force(points):
 
 def nearest_neighbour(points, start=0):
     """Heuristic. From the current node always go to the closest unvisited one."""
-    d = distance_matrix(points)
     n = len(points)
+    if n == 0:
+        return []
+    d = distance_matrix(points)
     unvisited = set(range(n))
     unvisited.remove(start)
     tour = [start]
